@@ -6,7 +6,6 @@ bower update
 
 
 Server dashboard on Heroku:
-
 https://dashboard.heroku.com/apps/resource-sharer-server/resources
 
 Server itself:
